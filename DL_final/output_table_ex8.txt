@@ -1,0 +1,41 @@
+
+SynthEval results
+=================================================================
+
+Utility metric description                    value   error                                 
++---------------------------------------------------------------+
+| PCA difference in eigenvalues (exp. var.):   0.0840           |
+| PCA angle diff. between eigenvectors     :   0.2600           |
+| Mixed correlation matrix difference      :   0.7881           |
+| Average empirical Hellinger distance     :   0.0474  0.0154   |
++---------------------------------------------------------------+
+
+Classification accuracy test     
+avg. of 5-fold cross val.:
+classifier model             acc_rr  acc_fr    diff   error
++---------------------------------------------------------------+
+| RandomForestClassifier  :   0.7858  0.5251  -0.2607  0.0250   |
+| AdaBoostClassifier      :   0.6010  0.5210  -0.0800  0.0196   |
+| SupportVectorMachine    :   0.6344  0.5548  -0.0796  0.0214   |
+| LogisticRegression      :   0.5965  0.5340  -0.0626  0.0402   |
++---------------------------------------------------------------+
+| Average                 :   0.6544  0.5337  -0.1207  0.0139   |
++---------------------------------------------------------------+
+
+hold out data results:
++---------------------------------------------------------------+
+| RandomForestClassifier  :   0.6610  0.6271  -0.0339           |
+| AdaBoostClassifier      :   0.6780  0.5085  -0.1695           |
+| SupportVectorMachine    :   0.6441  0.6949   0.0508           |
+| LogisticRegression      :   0.6441  0.6441   0.0000           |
++---------------------------------------------------------------+
+| Average                 :   0.6568  0.6186  -0.0381  0.0236   |
++---------------------------------------------------------------+
+    
+Privacy metric description                    value   error                                 
++---------------------------------------------------------------+
+| Hitting rate (0.03 x range(att))         :   0.0000           |
+| Epsilon identifiability risk             :   0.5336           |       
+| Privacy loss (diff. in eps. risk)        :   0.3277           |
++---------------------------------------------------------------+
+    
