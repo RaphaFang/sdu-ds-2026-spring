@@ -1,4 +1,0 @@
-rm -rf ~/Desktop/SDU-2026-fall-code/DL_final/.venv-synth
-brew uninstall python@3.12
-uv python uninstall 3.12
-uv cache clean
